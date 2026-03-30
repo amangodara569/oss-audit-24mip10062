@@ -13,7 +13,7 @@
 
 | 👤 Author | 🎓 University | 📋 Course | 🆔 Roll Number |
 |-----------|--------------|-----------|----------------|
-| Budhwani Gaurav Pratap | VIT Bhopal University | Open Source Software | 24MIP10087 |
+| AMAN GODARA | VIT Bhopal University | Open Source Software | 24MIP10062 |
 
 </div>
 
@@ -47,7 +47,7 @@ Python was born out of frustration with closed, inaccessible tools. Guido chose 
 ## 📁 Repository Structure
 
 ```
-oss-audit-24MIP10087/
+24mip10062/
 │
 ├── 📜 script1.sh          →  System Identity Report
 ├── 📜 script2.sh          →  FOSS Package Inspector
@@ -140,10 +140,10 @@ bash script5.sh
 
 ```bash
 # Step 1: Clone the repository
-git clone https://github.com/Gauravbudhwani/oss-audit-24MIP10087.git
+git clone https://github.com/Gauravbudhwani/24mip10062.git
 
 # Step 2: Move into the project folder
-cd oss-audit-24MIP10087
+cd 24mip10062
 
 # Step 3: Give execute permissions to all scripts
 chmod +x *.sh
